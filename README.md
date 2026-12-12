@@ -28,4 +28,4 @@ Using a clinical dataset of **10,000+ patient isolates**, this project evaluates
 ## Visualizations
 ![MDR by Bacterial Species](chart1_mdr_by_bacteria.png)
 ![Top Resisted Antibiotics](chart2_top_resisted_antibiotics.png)
-![Clinical Risk Factors](chart3_risk_factors_mdr.png)
+![Clinical Risk Factors](chart3_risk_factors_mdr%20(1).png)
